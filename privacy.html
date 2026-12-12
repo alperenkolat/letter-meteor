@@ -53,7 +53,7 @@
       <div class="mx-auto max-w-6xl pt-16 lg:pt-24">
         <p class="mb-5 inline-flex rounded-full border border-meteor-blue/25 bg-meteor-blue/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-meteor-blue">Privacy</p>
         <h1 class="max-w-3xl text-5xl font-semibold leading-[0.95] tracking-tight text-white sm:text-6xl lg:text-7xl">Data use stays simple and transparent.</h1>
-        <p class="mt-6 max-w-2xl text-lg leading-8 text-white/[0.68]">LetterMeteor is a single-player, iPhone-first word game. The current app behavior does not include account creation, ads, payment processing, location permission, or cross-app tracking.</p>
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-white/[0.68]">LetterMeteor is a single-player word game. No account is required. The game shows ads, offers optional in-app purchases, and uses analytics and crash reporting. This page explains what data is processed and the choices you have.</p>
         <div class="mt-8 flex flex-col gap-3 sm:flex-row">
           <a href="./support.html" class="inline-flex items-center justify-center rounded-full bg-white px-6 py-4 text-base font-semibold text-black shadow-blue transition hover:scale-[1.01]">Support Page</a>
           <a href="mailto:alperenkolat@outlook.com?subject=LetterMeteor%20Privacy%20Question&body=Hello,%0A%0AMy%20LetterMeteor%20privacy%20question:%0A%0A" class="inline-flex items-center justify-center rounded-full border border-white/[0.12] bg-white/[0.08] px-6 py-4 text-base font-semibold text-white/[0.88] transition hover:bg-white/[0.12]">Send Privacy Question</a>
@@ -67,52 +67,58 @@
           <p class="text-sm font-semibold uppercase tracking-[0.18em] text-white/[0.45]">Data Collection</p>
           <div class="mt-6 grid gap-3">
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold">Personal account data</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">The current build has no account creation, sign-in, or personal profile flow.</p>
+              <h2 class="font-semibold">Advertising</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">Ads are provided by Unity LevelPlay (ironSource) and Unity Ads. These services may process device identifiers (including the Apple advertising identifier if you allow tracking), IP address and the approximate location derived from it, device and operating system information, and ad interactions, to show and measure ads and to prevent fraud.</p>
             </div>
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold">Tracking</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">The app does not use cross-app tracking, ad targeting, or data broker sharing.</p>
+              <h2 class="font-semibold">Tracking and consent</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">On iOS, the advertising identifier is used only if you allow it in Apple's tracking permission prompt. In the European Economic Area, the United Kingdom and Switzerland, the game also asks for your consent to personalized ads. You can change that choice at any time in the game's Settings. If you decline, ads are not personalized.</p>
             </div>
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold">Analytics data</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">Usage signals such as app launches, session duration, screen interactions, feature interactions, mode selection, goal progress, store, sharing, and leaderboard interactions may be measured with Firebase Analytics.</p>
+              <h2 class="font-semibold">Analytics and crash reports</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">Firebase Analytics and Firebase Crashlytics (Google) process app-instance identifiers, device and operating system information, session data, gameplay and feature interactions, and crash diagnostics, to improve the game and fix problems.</p>
             </div>
           </div>
         </article>
-
         <article class="rounded-[2rem] border border-white/10 bg-meteor-panel p-6 shadow-soft sm:p-8">
           <p class="text-sm font-semibold uppercase tracking-[0.18em] text-white/[0.45]">App Behavior</p>
           <div class="mt-6 grid gap-3">
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold">Local gameplay data</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">Score, coins, level, streak, goal progress, and in-game statistics are stored locally on device.</p>
+              <h2 class="font-semibold">Accounts and Game Center</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">There is no account creation or sign-in in the game. If you use Apple Game Center, scores and achievements are handled by Apple under your Game Center settings.</p>
             </div>
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold">Word validation</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">Word checks are performed on device with bundled word lists. English UI uses the English list, and Turkish UI uses the Turkish list; online validation is not required for gameplay.</p>
+              <h2 class="font-semibold">Purchases</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">Purchases are processed by Apple. We do not receive your payment card information. Removing ads turns off banner and full-screen ads; rewarded ads stay optional.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
+              <h2 class="font-semibold">Local gameplay data</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">Score, coins, level, streak, goals and statistics are stored on your device. Word checks run on the device. Deleting the app removes this data.</p>
             </div>
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
               <h2 class="font-semibold">Data areas not used</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">The app does not include flows to collect location, contacts, camera, microphone, photo library, payment information, or purchase history.</p>
+              <p class="mt-2 leading-7 text-white/[0.62]">The game does not ask for precise location, contacts, camera, microphone or photo library access.</p>
             </div>
           </div>
         </article>
-
         <article class="rounded-[2rem] border border-white/10 bg-meteor-panel p-6 shadow-soft sm:p-8 lg:col-span-2">
-          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-white/[0.45]">Third-Party Services And Updates</p>
-          <div class="mt-6 grid gap-3 md:grid-cols-3">
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-white/[0.45]">Third Parties, Children and Your Choices</p>
+          <div class="mt-6 grid gap-3 md:grid-cols-2">
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold text-meteor-blue">Firebase Analytics</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">The current build uses Firebase Analytics. Firebase may process app-instance identifiers, device and operating system information, session data, and product interaction signals for analytics and product quality.</p>
+              <h2 class="font-semibold text-meteor-blue">Third-party privacy policies</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]"><a class="underline" href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity (ads, LevelPlay / ironSource)</a> · <a class="underline" href="https://policies.google.com/privacy">Google</a> · <a class="underline" href="https://firebase.google.com/support/privacy">Firebase</a></p>
             </div>
             <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
-              <h2 class="font-semibold text-meteor-gold">Ads and external sign-in</h2>
-              <p class="mt-2 leading-7 text-white/[0.62]">The current build does not use AdMob, ad networks, third-party sign-in, Firebase Auth, Crashlytics, Remote Config, or Messaging flows.</p>
+              <h2 class="font-semibold text-meteor-gold">Your choices</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">Turn tracking off in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. Change ad consent in the game's Settings. To ask about or request deletion of data, use the privacy question button above.</p>
             </div>
-            <div class="rounded-3xl border border-meteor-green/20 bg-meteor-green/10 p-5">
-              <h2 class="font-semibold text-meteor-green">Contact</h2>
-              <p class="mt-2 leading-7 text-white/[0.68]">Support and privacy buttons open the mail app with prepared subject lines.</p>
+            <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
+              <h2 class="font-semibold text-meteor-green">Children</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">The game is not directed to children under 13 and we do not knowingly collect personal data from them.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
+              <h2 class="font-semibold text-meteor-green">Changes</h2>
+              <p class="mt-2 leading-7 text-white/[0.62]">We update this page when the game's data practices change.</p>
             </div>
           </div>
         </article>
@@ -120,7 +126,7 @@
     </section>
 
     <footer class="px-5 pb-10 text-center text-sm text-white/[0.42] sm:px-8 lg:px-12">
-      This policy should be checked against the shipped production behavior and App Store Connect privacy answers.
+      Last updated: 13 December 2026
     </footer>
   </main>
 </body>
